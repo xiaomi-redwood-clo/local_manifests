@@ -16,6 +16,6 @@
 
        <!-- Vendor -->
        <project path="vendor/xiaomi/redwood" name="xiaomi-redwood-clo/vendor_xiaomi_redwood" remote="redwood" revision="celerity" />
-       <project path="vendor/xiaomi/redwood-miuicamera" name="xiaomi-redwood-clo/redwood_miuicamera" remote="redwood" revision="celerity" />
+       <project path="vendor/xiaomi/redwood-miuicamera" name="xiaomi-redwood-clo/vendor_xiaomi_redwood-miuicamera" remote="redwood" revision="celerity" />
 
 </manifest>
