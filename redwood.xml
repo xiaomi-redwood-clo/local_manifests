@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+       <remote name="redwood"
+                fetch="https://github.com" clone-depth="1" />
+                
+       <!-- Devices -->
+       <project path="device/xiaomi/redwood" name="xiaomi-redwood-clo/device_xiaomi_redwood_clo" remote="redwood" revision="celerity" />
+       <project path="device/xiaomi/redwood-patches" name="xiaomi-redwood-clo/device_xiaomi_redwood-patches" remote="redwood" revision="celerity" />
+
+       <!-- Hardware Dolby -->
+       <project path="hardware/dolby" name="xiaomi-redwood-clo/hardware_dolby" remote="redwood" revision="moto/dolby-dolbyvision" />
+
+       <!-- Kernel -->
+       <project path="device/xiaomi/redwood-kernel-6.18" name="xiaomi-redwood-clo/device_xiaomi_redwood-kernel-6.18" remote="redwood" revision="celerity" />
+
+       <!-- Vendor -->
+       <project path="vendor/xiaomi/redwood" name="xiaomi-redwood-clo/vendor_xiaomi_redwood" remote="redwood" revision="celerity" />
+       <project path="vendor/xiaomi/redwood-miuicamera" name="xiaomi-redwood-clo/redwood_miuicamera" remote="redwood" revision="celerity" />
+
+</manifest>
